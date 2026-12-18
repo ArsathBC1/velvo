@@ -1,2 +1,0 @@
-3D model: 'Sheen Chair' by Khronos Group — CC-BY 4.0
-https://github.com/KhronosGroup/glTF-Sample-Assets
