@@ -1,6 +1,7 @@
 import Seo from '@/components/ui/Seo';
 import Hero from '@/components/home/Hero';
 import BrandIntro from '@/components/home/BrandIntro';
+import Showroom3D from '@/components/home/Showroom3D';
 import FeaturedCollections from '@/components/home/FeaturedCollections';
 import Categories from '@/components/home/Categories';
 import HowItWorks from '@/components/home/HowItWorks';
@@ -17,6 +18,7 @@ export default function Home() {
       <Seo />
       <Hero />
       <BrandIntro />
+      <Showroom3D />
       <FeaturedCollections />
       <Categories />
       <HowItWorks />
