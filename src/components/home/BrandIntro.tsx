@@ -31,7 +31,7 @@ export default function BrandIntro() {
       <Reveal direction="left" className="relative">
         <div className="relative overflow-hidden rounded-xl3 shadow-soft">
           <motion.div style={{ y }} className="will-change-transform">
-            <SmartImage src={craftImages.fabric} alt="Upholstery fabric detail" width={900} className="aspect-[4/5] w-full object-cover" />
+            <SmartImage src={craftImages.hero} alt="Handcrafted leather sofa" width={900} className="aspect-[4/5] w-full object-cover" />
           </motion.div>
         </div>
         <div className="absolute -bottom-6 -left-6 hidden rounded-xl2 bg-ivory p-5 shadow-card sm:block">

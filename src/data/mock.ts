@@ -208,10 +208,11 @@ export const instagramStrip: string[] = [
 ];
 
 export const craftImages = {
-  frame: img('1600585154340-be6161a56a0c'),
-  foam: img('1618220179428-22790b461013'),
-  fabric: img('1620207418302-439b387441b0'),
-  stitching: img('1513519245088-0e12902e35ca'),
+  hero: img('1540574163026-643ea20ade25'),      // tan leather sofa — BrandIntro hero
+  frame: img('1616486338812-3dadae4b4ace'),     // styled living room
+  foam: img('1618220179428-22790b461013'),      // plush armchair — comfort
+  fabric: img('1555041469-a586c61ea9bc'),       // green velvet sofa — fabric
+  stitching: img('1493663284031-b7e3aefcae8e'), // tufted sofa — stitching detail
 };
 
 export const about = {

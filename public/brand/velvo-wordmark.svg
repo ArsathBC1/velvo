@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600">
+  <defs>
+    <linearGradient id="goldw" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9A268"/>
+      <stop offset="1" stop-color="#9A7A47"/>
+    </linearGradient>
+  </defs>
+  <!-- Sofa icon centered above wordmark -->
+  <g transform="translate(769,560) scale(2.3)" fill="none" stroke="url(#goldw)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 30c0-4 2-6 6-6h24c4 0 6 2 6 6"/>
+    <path d="M12 32c2.6 0 4 1.6 4 5v7h32v-7c0-3.4 1.4-5 4-5"/>
+    <path d="M16 44v4M48 44v4"/>
+    <path d="M20 24v8M44 24v8"/>
+  </g>
+  <text x="800" y="840" text-anchor="middle" font-family="Didot, 'Bodoni 72', 'Playfair Display', Georgia, serif" font-size="210" font-weight="500" letter-spacing="36" fill="#3B2F27">VELVO</text>
+  <line x1="560" y1="922" x2="1040" y2="922" stroke="url(#goldw)" stroke-width="3"/>
+  <text x="800" y="986" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="40" letter-spacing="20" fill="#B8925A">LUXURY SOFAS · MADE TO ORDER</text>
+</svg>

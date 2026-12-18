@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#43362C"/>
+      <stop offset="1" stop-color="#2A2522"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D9B57C"/>
+      <stop offset="0.5" stop-color="#C19A5E"/>
+      <stop offset="1" stop-color="#9A7A47"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="url(#bg)"/>
+  <circle cx="500" cy="500" r="446" fill="none" stroke="#B8925A" stroke-width="2" opacity="0.55"/>
+  <circle cx="500" cy="500" r="430" fill="none" stroke="#B8925A" stroke-width="1" opacity="0.3"/>
+  <!-- Sofa icon (from site preloader/favicon) -->
+  <g transform="translate(276,150) scale(7)" fill="none" stroke="url(#gold)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 30c0-4 2-6 6-6h24c4 0 6 2 6 6"/>
+    <path d="M12 32c2.6 0 4 1.6 4 5v7h32v-7c0-3.4 1.4-5 4-5"/>
+    <path d="M16 44v4M48 44v4"/>
+    <path d="M20 24v8M44 24v8"/>
+  </g>
+  <!-- divider -->
+  <line x1="365" y1="610" x2="635" y2="610" stroke="#B8925A" stroke-width="1.5" opacity="0.8"/>
+  <!-- wordmark -->
+  <text x="500" y="710" text-anchor="middle" font-family="Didot, 'Bodoni 72', 'Playfair Display', Georgia, serif" font-size="118" font-weight="500" letter-spacing="24" fill="#F7F2EA">VELVO</text>
+  <!-- tagline -->
+  <text x="500" y="772" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="28" letter-spacing="12" fill="#C4B19A">LUXURY SOFAS</text>
+</svg>
