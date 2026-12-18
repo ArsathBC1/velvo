@@ -238,12 +238,12 @@ export const about = {
     caption: 'Inside the atelier — from raw hardwood to finished sofa.',
   },
   gallery: [
-    img('1600585154340-be6161a56a0c', 800),
-    img('1620207418302-439b387441b0', 800),
-    img('1513519245088-0e12902e35ca', 800),
-    img('1618220179428-22790b461013', 800),
-    img('1567016432779-094069958ea5', 800),
-    img('1631049307264-da0ec9d70304', 800),
+    img('1540574163026-643ea20ade25', 800), // tan leather sofa
+    img('1555041469-a586c61ea9bc', 800),    // green velvet sofa
+    img('1567016432779-094069958ea5', 800), // rust sofa
+    img('1618220179428-22790b461013', 800), // plush armchair
+    img('1616486338812-3dadae4b4ace', 800), // beige sectional
+    img('1604014237800-1c9102c219da', 800), // modern living room
   ],
   process: [
     { title: 'Design & measure', text: 'We translate your space, theme and references into a buildable design and exact dimensions.' },
