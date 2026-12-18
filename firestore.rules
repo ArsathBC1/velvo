@@ -1,0 +1,36 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // An admin is any signed-in user with a doc in /admins/{uid}.
+    function isAdmin() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    // Public content collections: anyone may READ, only admins may WRITE.
+    match /settings/{doc}   { allow read: if true; allow write: if isAdmin(); }
+    match /hero/{doc}       { allow read: if true; allow write: if isAdmin(); }
+    match /categories/{doc} { allow read: if true; allow write: if isAdmin(); }
+    match /products/{doc}   { allow read: if true; allow write: if isAdmin(); }
+    match /fabrics/{doc}    { allow read: if true; allow write: if isAdmin(); }
+    match /portfolio/{doc}  { allow read: if true; allow write: if isAdmin(); }
+    match /testimonials/{doc} { allow read: if true; allow write: if isAdmin(); }
+    match /howSteps/{doc}   { allow read: if true; allow write: if isAdmin(); }
+    match /catalogue/{doc}  { allow read: if true; allow write: if isAdmin(); }
+    match /pages/{doc}      { allow read: if true; allow write: if isAdmin(); }
+
+    // Enquiries: the public may CREATE only; only admins may read/update/delete.
+    match /enquiries/{doc} {
+      allow create: if request.resource.data.phone is string
+                    && request.resource.data.phone.size() >= 6;
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Admin registry: readable only to admins, never writable from the client.
+    match /admins/{uid} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+  }
+}
